@@ -1,0 +1,75 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+% Formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+    {\Huge \textbf{Anav Shukla}} \\
+    \vspace{2pt}
+    \href{mailto:shuklaanav2504@gmail.com}{shuklaanav2504@gmail.com} $|$ +91 9580869004 $|$ 
+    \href{https://www.linkedin.com/in/anav-shukla-288b26257}{https://www.linkedin.com/in/anav-shukla-288b26257}
+\end{center}
+
+%-----------Summary----------------
+\section*{Summary}
+B.Tech IT student at GL Bajaj Institute of Technology and Management, Greater Noida, with a solid foundation in programming, algorithms, and problem-solving. Passionate about applying technical skills to real-world challenges and eager to contribute to impactful projects. Quick learner with a drive for innovation, adaptability, and continuous growth in a dynamic environment.
+
+
+%-----------EDUCATION-----------------
+\section*{Education}
+\begin{itemize}[leftmargin=*]
+\item\textbf{Bachelor of Technology (Information Technology)} \\
+\hfill GL Bajaj Institute of Technology and Management      
+\textit{(2022 – Present)}
+
+\item\textbf{Higher Secondary Certificate (CBSE)}\\
+\hfill Manbodhan Prasad Public School, Kanpur \\
+\textit{Completed: 2022} 
+\end{itemize}
+
+%-------------
+\section*{Skills}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Programming:} Java, Python
+    \item \textbf{Databases:} MySQL
+    \item \textbf{Web Development:} HTML, CSS
+    \item \textbf{Core Skills:} Problem Solving Mindset, Time Management, Effective Communication
+\end{itemize}
+
+%-----------PROJECTS-----------------
+\section*{Projects}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Image Classification System} \\
+    Built an image classification model using TensorFlow and Keras, improving accuracy by 92\% on the CIFAR-10 dataset.\\ 
+    Preprocessed and augmented datasets (resizing, normalization, rotation) to enhance model performance.\\
+    Utilized TensorFlow and Keras to build, train, and evaluate deep learning models.
+   
+    
+    \item \textbf{Tic-Tac-Toe Game (Java, AI, MySQL)} \\
+    Developed a console-based Tic-Tac-Toe game in Java with an AI opponent using the Minimax algorithm. Integrated MySQL via JDBC to persist player results (wins/losses/draws) and created SQL queries to analyze game statistics. Strengthened understanding of algorithms, database connectivity, and clean object-oriented design.
+\end{itemize}
+
+%-----------CERTIFICATIONS-----------------
+\section*{Achievements}
+\begin{itemize}[leftmargin=*]
+    \item Qualified \textbf{NTSE Stage 1}
+    \item\textbf{Certifications} Java, Data Analytics, Generative AI, Amazon AWS, AI \& ML
+    \item Solved \textbf{300+ problems} on LeetCode
+    
+\end{itemize}
+\section*{Languages}
+\begin{itemize}[leftmargin=*]
+    \item English
+     \item Hindi
+      \item Japanese(N5)
+\end{itemize}
+
+\end{document}
