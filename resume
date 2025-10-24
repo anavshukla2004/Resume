@@ -51,10 +51,18 @@ B.Tech IT student at GL Bajaj Institute of Technology and Management, Greater No
     Built an image classification model using TensorFlow and Keras, improving accuracy by 92\% on the CIFAR-10 dataset.\\ 
     Preprocessed and augmented datasets (resizing, normalization, rotation) to enhance model performance.\\
     Utilized TensorFlow and Keras to build, train, and evaluate deep learning models.
-   
+
+
+    \item \textbf{Face Recognition Attendance} \\
+    Built a real-time face recognition attendance system using webcam input.\\
+    Added blink-based spoof detection to prevent photo impersonation.\\
+    Automated CSV logging of name, date, and time for recognized faces.\\
+    Applied image processing and facial encoding techniques for accuracy.
     
     \item \textbf{Tic-Tac-Toe Game (Java, AI, MySQL)} \\
-    Developed a console-based Tic-Tac-Toe game in Java with an AI opponent using the Minimax algorithm. Integrated MySQL via JDBC to persist player results (wins/losses/draws) and created SQL queries to analyze game statistics. Strengthened understanding of algorithms, database connectivity, and clean object-oriented design.
+    Developed a console-based Tic-Tac-Toe game in Java with an AI opponent using the Minimax algorithm.\\
+    Integrated MySQL via JDBC to persist player results (wins/losses/draws) and created SQL queries to analyze game statistics.\\
+    Strengthened understanding of algorithms, database connectivity, and clean object-oriented design.
 \end{itemize}
 
 %-----------CERTIFICATIONS-----------------
